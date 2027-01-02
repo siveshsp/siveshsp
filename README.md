@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on Web and Application Security systems<br>👯 I’m looking to collaborate on Security researcher<br>🌱 I’m currently learning Go, JavaScript and Java<br>💬 Ask me about anything related to security
+🔭 I’m currently working on Web Security, AppSec and System systems<br>👯 I’m looking to collaborate on Security researcher<br>🌱 I’m currently learning Go, JavaScript and Java<br>💬 Ask me about anything related to security
 
 
 ## 🌐 Socials:
